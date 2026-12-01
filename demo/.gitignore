@@ -1,0 +1,10 @@
+*.o
+*.obj
+*.exe
+*.pdb
+*.ilk
+build/
+tl_test.log
+tl_test.csv
+capture_*.ppm
+screenshot_*.ppm

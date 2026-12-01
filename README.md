@@ -63,6 +63,23 @@ Windows 9x, versión **9.51.14**), centrado en:
 
 ---
 
+## Demo de diagnóstico T&L
+
+En [`demo/`](demo/) hay una demo Win32/OpenGL 1.1 para probar el S3TL en una
+máquina con Savage 2000 y Windows 9x:
+
+- cubo y rejilla girando, con FPS y gráfica de frame times,
+- 10 presets que pasan transform, lighting, proyección, clipping, fog y texture
+  matrix de SW a HW,
+- split-screen contra una referencia software,
+- comparación numérica con captura de PPM y diff amplificado,
+- auto-test por pares de etapas y benchmark sin vsync.
+
+Ver [`demo/README.md`](demo/README.md) para compilar, teclas y cómo interpretar
+los resultados.
+
+---
+
 ## Artefactos analizados
 
 | Archivo | Tamaño | MD5 |
